@@ -1,0 +1,5 @@
+{
+  "name": "Sistema de Control de Requisiciones",
+  "description": "Una aplicación web para gestionar, crear y consultar requisiciones de pago, con funcionalidades de filtrado, exportación y gestión de beneficiarios.",
+  "requestFramePermissions": []
+}
